@@ -1,5 +1,4 @@
 # Editors
-.vscode/
 .idea/
 
 
@@ -27,3 +26,5 @@ coverage.xml
 # IPython
 profile_default/
 ipython_config.py
+config.bat
+node_modules
